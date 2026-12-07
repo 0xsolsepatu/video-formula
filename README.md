@@ -1,8 +1,16 @@
 # Best AI Video Formula for Animation
 
-Entry for make.fun competition `u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804`
-— "Best AI Video Formula for Animation: Lock Character, Sound & Quality" ($2 prize,
-deadline 2026-12-07T16:30:00Z).
+[![make.fun · u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![rank](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/0xsolsepatu/video-formula/rank.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+[![reward](https://make.fun/badge/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804/0xsolsepatu/video-formula/reward.svg)](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804)
+
+A one-page, repeatable formula for AI animation video that locks character, sound and quality scene by scene, so every clip in a series looks and sounds like it came from the same production. Entered in [make.fun's "Best AI Video Formula for Animation — Lock Character, Sound & Quality" bounty](https://make.fun/bounty/u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804) ($2 prize, deadline 2026-12-07T16:30:00Z).
+
+## Run it
+
+```sh
+python3 main.py
+```
 
 ## What it is
 
